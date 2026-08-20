@@ -16,7 +16,7 @@ Currently building osu! Analyzer, a personal project using Java and Spring Boot 
 
 ## Featured Projects
 
-### WashWise – Laundry Reservation System
+### [WashWise – Laundry Reservation System](https://github.com/SShrestha57/LaundryApp)
 
 WashWise is a team-built application that allows apartment tenants to view available laundry machines, make reservations, manage bookings, and pay for laundry cycles, while building managers can monitor machines and revenue.
 

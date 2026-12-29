@@ -146,14 +146,16 @@ The project is intended to strengthen my knowledge of backend development, API i
 
 ---
 
-## Event Horizon
+## Contribution Activity
 
 <p align="center">
-  <img src="assets/event-horizon-activity.gif" alt="Decorative black hole animation" width="100%" />
+  <img src="assets/contribution-graph.svg"
+       alt="Event Horizon - GitHub Contribution Graph"
+       width="100%" />
 </p>
 
 <p align="center">
-  <i>A cosmic visualization inspired by GitHub contribution activity.</i>
+  <i>Event Horizon — Every contribution leaves a mark.</i>
 </p>
 
 ---

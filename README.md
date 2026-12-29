@@ -2,6 +2,10 @@
 <h1 align="center">Hi, I'm Pedro Vera Franco</h1>
 
 <p align="center">
+  <img src="assets/event-horizon.png" alt="Event Horizon Banner" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D95363&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Data+Engineer;Backend+Development;Always+Learning.+Always+Building." alt="Typing animation" />
 </p>
 

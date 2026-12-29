@@ -149,7 +149,7 @@ The project is intended to strengthen my knowledge of backend development, API i
 ## Contribution Activity
 
 <p align="center">
-  <img src="assets/contribution-graph.svg"
+  <img src="https://raw.githubusercontent.com/Pedrovera15xd/Pedrovera15xd/main/assets/contribution-graph.svg?v=3"
        alt="Event Horizon - GitHub Contribution Graph"
        width="100%" />
 </p>

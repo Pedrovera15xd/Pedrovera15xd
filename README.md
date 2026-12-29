@@ -146,6 +146,18 @@ The project is intended to strengthen my knowledge of backend development, API i
 
 ---
 
+## Contribution Activity
+
+<p align="center">
+  <img src="assets/event-horizon-activity.gif" alt="Event Horizon Contribution Animation" width="100%" />
+</p>
+
+<p align="center">
+  <i>Contribution activity — Event Horizon edition.</i>
+</p>
+
+---
+
 <p align="center">
   <i>Always learning. Always building.</i>
 </p>

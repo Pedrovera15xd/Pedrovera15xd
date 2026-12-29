@@ -1,20 +1,17 @@
 
-<h1 align="center">Hi, I'm Pedro Vera Franco</h1>
+<h1 align="center">Pedro Vera Franco</h1>
 
 <p align="center">
-  <img src="assets/event-horizon.png" alt="Event Horizon Banner" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=D95363&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Data+Engineer;Backend+Development+%26+Databases" alt="Professional interests" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D95363&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Data+Engineer;Backend+Development;Always+Learning.+Always+Building." alt="Typing animation" />
+  Computer Science Undergraduate at The City College of New York
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pedroverafranco/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Pedrovera15xd">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -22,127 +19,114 @@
 
 ## About Me
 
-I am a Computer Science student at The City College of New York, interested in data engineering, backend development, databases, and software infrastructure.
+I am a Computer Science undergraduate at The City College of New York, with a focus on data engineering, backend development, and relational database systems.
 
-I enjoy building practical applications, exploring new technologies, and continuously improving my technical and problem-solving skills.
+My project experience includes database design, API integration, collaborative software development, and application containerization.
 
-```text
-> whoami
+I am currently expanding my knowledge of Python-based data processing, backend architecture, and cloud infrastructure.
 
-pedro@github
-------------------------------------------
-Education:   CCNY - Grove School of Engineering
-Major:       Computer Science
-Focus:       Data Engineering & Backend
-Languages:   Python, Java, SQL
-Database:    MySQL
-Building:    osu! Analyzer - Python Edition
-Learning:    FastAPI, PostgreSQL, AWS
-OS:          Windows / Ubuntu
-------------------------------------------
-```
-
-## Tech Stack
+## Technical Skills
 
 ### Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python and Java" />
-  <img src="https://img.shields.io/badge/SQL-444444?style=for-the-badge" alt="SQL" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python and Java" />
 
-### Backend and Databases
+**Python · Java · SQL**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,mysql&theme=dark" alt="Spring and MySQL" />
-</p>
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=spring,mysql&theme=dark" alt="Spring and MySQL" />
+
+**Spring Boot · REST APIs · MySQL**
 
 ### Web Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS and React" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Web technologies" />
+
+**HTML · CSS · React**
 
 ### Developer Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,maven,vscode&theme=dark&perline=7" alt="Developer tools" />
-</p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,maven,vscode&theme=dark" alt="Developer tools" />
+
+**Docker · Git · GitHub · Linux · Postman · Maven · VS Code**
 
 ### Currently Learning
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,aws&theme=dark" alt="FastAPI, PostgreSQL and AWS" />
-</p>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,aws&theme=dark" alt="Currently learning" />
+
+**FastAPI · PostgreSQL · AWS**
 
 ---
 
 ## Featured Projects
 
-### [WashWise - Laundry Reservation System](https://github.com/SShrestha57/LaundryApp)
+### [WashWise — Laundry Reservation System](https://github.com/SShrestha57/LaundryApp)
 
-A collaborative application for managing laundry machine reservations, payments, and building operations.
+**Focus:** Relational Database Development & Containerization
 
-- Designed and implemented relational database components.
-- Developed reservation validation using stored procedures and triggers.
-- Used Docker to support a consistent development environment.
+A collaborative application designed to manage laundry machine reservations, payments, and building operations.
 
-**Technologies**
+**Technical Contributions**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,docker,git&theme=dark" alt="WashWise technologies" />
-</p>
+- Designed and implemented relational database components using MySQL.
+- Developed stored procedures and triggers to enforce reservation rules and maintain data integrity.
+- Validated database functionality through 22 test cases.
+- Configured Docker Compose to support a consistent development environment.
 
-### [DRAMP - AI-Enabled Multimodal Smart Bookstore](https://github.com/Aaron-Madou/DRAMP-AI-Enabled-Multimodal-Smart-Bookstore)
+**Technologies:** SQL, MySQL, Docker, Docker Compose, Git
 
-A collaborative software engineering project focused on developing an AI-enabled bookstore application.
+<img src="https://skillicons.dev/icons?i=mysql,docker,git&theme=dark" alt="WashWise technologies" />
 
-- Contributed to frontend application functionality.
-- Implemented shopping cart, checkout, and review-related features.
-- Participated in collaborative development and testing.
+### [DRAMP — AI-Enabled Multimodal Smart Bookstore](https://github.com/Aaron-Madou/DRAMP-AI-Enabled-Multimodal-Smart-Bookstore)
 
-**Technologies**
+**Focus:** Frontend Development & Software Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,git,github&theme=dark" alt="DRAMP technologies" />
-</p>
+A team-based software engineering project involving the development of an AI-enabled bookstore application.
 
-### osu! Analyzer - Python Edition
+**Technical Contributions**
+
+- Implemented frontend functionality for shopping cart and checkout operations.
+- Developed review validation features to prevent duplicate user reviews.
+- Contributed to application testing, requirements documentation, and collaborative development.
+
+**Technologies:** JavaScript, HTML, CSS, Git, GitHub
+
+<img src="https://skillicons.dev/icons?i=js,html,css,git&theme=dark" alt="DRAMP technologies" />
+
+### osu! Analyzer — Python Edition
 
 ![Status](https://img.shields.io/badge/Status-In_Development-D95363?style=flat-square)
 
-A personal project focused on retrieving, processing, storing, and analyzing player and gameplay data from the osu! API.
+**Focus:** Backend Development & Data Engineering
 
-The project is intended to strengthen my knowledge of backend development, API integration, databases, and data engineering.
+A personal project designed to retrieve, process, store, and analyze player and gameplay data from the osu! API.
 
-**Target Technologies**
+**Project Objectives**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,docker&theme=dark" alt="osu! Analyzer target technologies" />
-</p>
+- Integrate external APIs using Python and FastAPI.
+- Process and validate structured gameplay data.
+- Implement relational data storage and analytical queries.
+- Establish a reproducible containerized development environment.
 
----
+**Target Technologies:** Python, FastAPI, SQL, MySQL, Docker
 
-## Education and Certifications
-
-- **The City College of New York**
-  - Bachelor of Science in Computer Science
-  - Grove School of Engineering
-
-- **CodePath**
-  - Technical Interview Preparation
-  - Web Development
+<img src="https://skillicons.dev/icons?i=python,fastapi,mysql,docker&theme=dark" alt="osu! Analyzer target technologies" />
 
 ---
 
-## Current Focus
+## Education
 
-- Python programming and data processing
-- SQL and relational database design
-- REST APIs and backend development
-- Docker and containerization
-- Cloud infrastructure with AWS
-- Data engineering fundamentals
+**The City College of New York**  
+Grove School of Engineering  
+Bachelor of Science in Computer Science — In Progress
+
+## Certifications
+
+| Program | Organization |
+| :--- | :--- |
+| Technical Interview Preparation (TIP 101) | CodePath |
+| Introduction to Web Development (WEB 101) | CodePath |
 
 ---
 
@@ -150,16 +134,21 @@ The project is intended to strengthen my knowledge of backend development, API i
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Pedrovera15xd/Pedrovera15xd/main/assets/contribution-graph.svg?v=3"
-       alt="Event Horizon - GitHub Contribution Graph"
+       alt="Event Horizon - Animated GitHub Contribution Graph"
        width="100%" />
 </p>
 
 <p align="center">
-  <i>Event Horizon — Every contribution leaves a mark.</i>
+  <b>Event Horizon</b>
+  <br />
+  Automated contribution visualization using real GitHub activity data.
+  <br />
+  <sub>Python · GraphQL API · SVG · GitHub Actions</sub>
 </p>
 
 ---
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  Open to internship opportunities in Data Engineering,
+  Backend Development, and Software Engineering.
 </p>
